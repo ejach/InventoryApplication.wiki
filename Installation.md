@@ -8,7 +8,7 @@
 
 ### Docker
 
-_As of right now there is no image uploaded to a container repository because it is in its early stages. Once it is uploaded to a container repository (most likely on GitHub) these instructions will change._
+`docker run -it -e host=<host> -e port=<port> -e db_file=<db_file> -e db=<db> ghcr.io/ejach/inventoryapplication:latest`
 
 1. Change the environment variables to your liking in `.env`:
 ```bash
