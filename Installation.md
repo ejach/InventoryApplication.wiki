@@ -1,5 +1,3 @@
-## [Installation](https://github.com/ejach/InventoryApplication/wiki/Installation)
-
 ### Manual
 
 #### Prerequisites
