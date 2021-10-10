@@ -34,3 +34,4 @@ web: gunicorn wsgi:app 0.0.0.0:$PORT
 8. Create a Heroku app by running `$ heroku create <app_name>`
 9. Push the app to Heroku by running `$ heroku container:push web --app <app_name>`
 10. After it is pushed, release it to Heroku by running `$ heroku container:release web --app <app_name>`
+11. Change the Config Vars on [heroku](https://heroku.com) by going to `<app_name> > Settings > Reveal Config Vars` and from there enter your [Environment Variables](https://github.com/ejach/InventoryApplication/blob/main/example.env).
