@@ -25,9 +25,18 @@
 ---
 >     port = int(environ.get("PORT", 5000))
 >     app.run(host='0.0.0.0', port=port)
-
 ```
-7. Create a file with no extension named `Procfile` and enter the following:
+7. Add this to `views.py`:
+```python
+@app.before_request
+def before_request():
+    if not request.is_secure:
+        url = request.url.replace('http://', 'https://', 1)
+        code = 301
+        return redirect(url, code=code)
+```
+
+8. Create a file with no extension named `Procfile` and enter the following:
 ```Procfile
 web: gunicorn wsgi:app 0.0.0.0:$PORT
 ```
