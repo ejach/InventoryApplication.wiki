@@ -24,7 +24,7 @@
 <     app.run()
 ---
 >     port = int(environ.get("PORT", 5000))
->     app.run(host='0.0.0.0', port=port)
+>     app.run(host='0.0.0.0', port=port, ssl_context='adhoc')
 ```
 
 7. Create a file with no extension named `Procfile` and enter the following:
