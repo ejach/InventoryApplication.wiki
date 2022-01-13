@@ -4,7 +4,12 @@
 - [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli) installed
 - [Docker](https://docs.docker.com/engine/install/) installation
 ## Deployment
-1. Make sure Docker is running (i.e. run `$ docker ps -a` to check this)
+1. Make sure Docker is running (i.e. run `$ docker ps -a` to check this) 
+
+
+> If running on MacOS on an M1 chip, make sure to run `$ export DOCKER_DEFAULT_PLATFORM=linux/amd64` to prevent an `Exec format error` from being thrown when deploying to Heroku ([Source](https://medium.com/geekculture/from-apple-silicon-to-heroku-docker-registry-without-swearing-36a2f59b30a3))
+
+
 2. Login to the Heroku CLI by running `$ heroku login`
 3. Login to the Heroku Container Registry by running `$ heroku container:login` and it will return `Login Succeeded`
 4. `cd` into the `InventoryApplication` directory
